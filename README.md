@@ -102,9 +102,9 @@ Minha principal linguagem de programação, com foco em lógica de programação
     <a href="https://www.linkedin.com/in/AilsonAlmeida">
         <img src="https://img.shields.io/badge/LinkedIn-AilsonAlmeida-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
     </a>
-    <a href="mailto:ailsonti2025@gmail.com">
-        <img src="https://img.shields.io/badge/Gmail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-    </a>
+    <a href="https://mail.google.com/mail/?view=cm&to=ailsonti2025@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
 </p>
 
 ---
