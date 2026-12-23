@@ -1,114 +1,112 @@
-# 👋 Olá! Eu sou Ailson Almeida
+# 👨🏻‍💻 Ailson Almeida
 
-### ☕ Java Developer | Full Stack Developer em formação
+**`Java Developer | Full Stack Developer em formação`**
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Full%20Stack-Developer-1572B6?style=for-the-badge" />
+Olá! Me chamo Ailson Almeida, sou estudante de Ciências da Computação na Faculdade Estácio e apaixonado por tecnologia, programação e inovação.
+
+Atualmente, estou desenvolvendo minhas habilidades em programação, com foco principal na linguagem Java e no desenvolvimento Backend. Também estou ampliando meus conhecimentos em desenvolvimento Frontend, banco de dados e Inteligência Artificial.
+
+Meu objetivo é me tornar um desenvolvedor Full Stack, construir aplicações reais e transformar conhecimento em soluções tecnológicas.
+
+<p align="left">
+    <a href="https://github.com/AilsonAlmeida?tab=followers">
+        <img alt="Seguidores" title="Seguidores GitHub" src="https://custom-icon-badges.demolab.com/github/followers/AilsonAlmeida?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"/>
+    </a>
+    <a href="https://github.com/AilsonAlmeida?tab=repositories&sort=stargazers">
+        <img alt="Estrelas" title="Estrelas GitHub" src="https://custom-icon-badges.demolab.com/github/stars/AilsonAlmeida?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas"/>
+    </a>
 </p>
-
-🚀 Bem-vindo ao meu GitHub!
-
-Sou estudante de Ciências da Computação na Faculdade Estácio, apaixonado por tecnologia, programação e inovação.
-
-Atualmente, estou direcionando meus estudos para Java, desenvolvimento Backend e tecnologias Full Stack.
-
-Meu objetivo é construir aplicações modernas, desenvolver projetos reais e evoluir constantemente como profissional de tecnologia.
 
 ---
 
-## ☕ Minha principal linguagem
+### ☕ Minha principal linguagem
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java" width="65"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="55" alt="Java"/>
 </p>
 
 **Java 17**
 
-Minha principal linguagem de programação, com foco em lógica de programação, Programação Orientada a Objetos e desenvolvimento de aplicações.
+Minha principal linguagem de programação, com foco em lógica de programação, Programação Orientada a Objetos e desenvolvimento Backend.
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+### 🤖 Linguagens e Tecnologias
 
-**Backend**
+**Backend e Banco de Dados**
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+<p align="left">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" alt="Java"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/spring/spring-original.svg" width="40" alt="Spring"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" alt="MySQL"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" alt="Python"/>
+</p>
 
 **Frontend**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<p align="left">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" alt="HTML5"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" alt="CSS3"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"/>
+</p>
 
-**Outras tecnologias**
+**Ferramentas de Desenvolvimento**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
-
----
-
-## 📚 Atualmente estudando
-
-- Java 17 e Programação Orientada a Objetos.
-- Formação Java Developer – DIO.
-- Desenvolvimento Backend com Spring Boot.
-- Desenvolvimento Full Stack.
-- Banco de Dados e SQL.
-- APIs REST.
-- Inteligência Artificial aplicada ao desenvolvimento de software.
-
----
-
-## 📊 Estatísticas do GitHub
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AilsonAlmeida&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AilsonAlmeida&layout=compact&theme=tokyonight"/>
+<p align="left">
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" alt="Git"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" alt="GitHub"/>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" width="40" alt="IntelliJ IDEA"/>
 </p>
 
 ---
 
-## 🎯 Meus objetivos
+### 📚 Atualmente estudando
+
+- Formação Java Developer – DIO.
+- Java 17 e Programação Orientada a Objetos.
+- Desenvolvimento Backend com Spring Boot.
+- Banco de Dados MySQL e SQL.
+- APIs REST.
+- Desenvolvimento Full Stack.
+- Python e Inteligência Artificial aplicada à programação.
+
+---
+
+### 📊 Estatísticas do GitHub
+
+<p align="center">
+    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=AilsonAlmeida&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" alt="Estatísticas GitHub"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AilsonAlmeida&theme=tokyonight&layout=compact&langs_count=8&locale=pt-br" alt="Linguagens mais utilizadas"/>
+</p>
+
+---
+
+### 🎯 Meus objetivos
 
 - Tornar-me um desenvolvedor Full Stack.
 - Aprofundar meus conhecimentos em Java.
-- Desenvolver aplicações com Spring Boot.
+- Desenvolver aplicações profissionais com Spring Boot.
 - Aprender novas tecnologias.
 - Aplicar Inteligência Artificial em projetos.
 - Conquistar uma oportunidade profissional na área de tecnologia.
-- Contribuir com projetos Open Source.
+- Desenvolver projetos reais e contribuir com a comunidade.
 
 ---
 
-## 📂 Meus projetos
-
-Aqui compartilho meus exercícios, projetos acadêmicos e aplicações desenvolvidas durante minha jornada na programação.
-
-Estou sempre buscando novos desafios e oportunidades para aprender e evoluir.
-
----
-
-## 📫 Vamos nos conectar?
+### 📫 Entre em contato comigo
 
 <p align="left">
-  <a href="https://github.com/AilsonAlmeida">
-    <img src="https://img.shields.io/badge/GitHub-AilsonAlmeida-181717?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://www.linkedin.com/in/AilsonAlmeida">
-    <img src="https://img.shields.io/badge/LinkedIn-AilsonAlmeida-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:ailsonti2025@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-ailsonti2025%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+    <a href="https://github.com/AilsonAlmeida">
+        <img src="https://img.shields.io/badge/GitHub-AilsonAlmeida-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+    </a>
+    <a href="https://www.linkedin.com/in/AilsonAlmeida">
+        <img src="https://img.shields.io/badge/LinkedIn-AilsonAlmeida-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+    </a>
+    <a href="mailto:ailsonti2025@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-Contato-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+    </a>
 </p>
 
 ---
 
-⭐ **"A evolução acontece quando transformamos aprendizado em prática."**
-
-</div>
+⭐ **Transformando conhecimento em código e aprendizado em evolução!**
